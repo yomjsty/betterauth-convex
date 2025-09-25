@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Belajar Next.js 15 dengan Convex",
+    "slug": "belajar-nextjs-15-dengan-convex",
+    "content": "Artikel ini membahas bagaimana membangun aplikasi modern dengan Next.js 15 dan Convex.",
+    "userId": "m5769z0544tsxkb0cer939fnpd7r8edn"
+  },
+  {
+    "title": "Optimasi Prisma dengan PostgreSQL",
+    "slug": "optimasi-prisma-dengan-postgresql",
+    "content": "Panduan praktis untuk meningkatkan performa Prisma di production menggunakan PostgreSQL.",
+    "userId": "m5769z0544tsxkb0cer939fnpd7r8edn"
+  }
+]
